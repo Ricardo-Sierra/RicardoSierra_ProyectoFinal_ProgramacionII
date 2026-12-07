@@ -1,0 +1,17 @@
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\bin\Debug\Proyecto_BD_Videojuegos.exe.config
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\bin\Debug\Proyecto_BD_Videojuegos.exe
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\bin\Debug\Proyecto_BD_Videojuegos.pdb
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.csproj.AssemblyReference.cache
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.Form1.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.Properties.Resources.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.pantallaVer.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.csproj.GenerateResource.cache
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.csproj.CoreCompileInputs.cache
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.exe
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.pdb
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.exe.config
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.Form2.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.pantallaInicio.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.UserControl3.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.LoginForm.resources
+C:\Users\RICARDO\Documents\Programacion\Proyecto_BD_Videojuegos\obj\Debug\Proyecto_BD_Videojuegos.Form4.resources
